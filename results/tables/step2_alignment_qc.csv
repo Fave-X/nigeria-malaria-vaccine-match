@@ -1,0 +1,3 @@
+cohort,total_seqs_incl_3d7,field_seqs,alignment_length_aa,unaligned_min_aa,unaligned_median_aa,unaligned_max_aa,overall_gap_pct,internal_gap_pct,terminal_gap_pct,cols_ge90_coverage,cols_ge50_coverage,th2r_full_cov_pct,th3r_full_cov_pct
+Nigeria_Pf8_Cterm,122,121,125,125,125.0,125,0.0,0.0,0.0,125,125,100.0,100.0
+Cameroon_Ghana_NCBI_Cterm,93,92,125,65,65.0,103,34.202,0.0,34.202,65,65,100.0,96.74

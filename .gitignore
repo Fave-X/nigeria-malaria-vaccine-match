@@ -1,0 +1,19 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local tools & binaries (e.g., standalone MAFFT)
+tools/
+
+# Raw downloaded data (re-downloadable from public MalariaGEN Pf8, NCBI, and RCSB PDB)
+data/raw/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

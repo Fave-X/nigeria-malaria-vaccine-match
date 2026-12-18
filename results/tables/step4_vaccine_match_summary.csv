@@ -1,0 +1,13 @@
+cohort,region,region_len_aa,n_evaluated,exact_3d7_match_n,exact_3d7_match_pct,differing_n,differing_pct,unique_haplotypes,haplotype_diversity_Hd,median_aa_diffs,iqr_aa_diffs,max_aa_diffs
+Nigeria_Pf8,Full C-term (273-397),125,121,8,6.61,113,93.39,39.0,0.947,8.0,7.0–8.0,10.0
+Nigeria_Pf8,Th2R (311-327),17,121,8,6.61,113,93.39,23.0,0.9343,4.0,4.0–5.0,6.0
+Nigeria_Pf8,Th3R (352-363),12,121,10,8.26,111,91.74,13.0,0.7833,1.0,1.0–2.0,4.0
+Nigeria_Pf8,Th2R+Th3R combined (29 aa),29,121,8,6.61,113,93.39,33.0,0.9442,6.0,5.0–7.0,8.0
+Nigeria_Pf8,RII+ (331-348),18,121,121,100.0,0,0.0,1.0,0.0,0.0,0.0–0.0,0.0
+Nigeria_Pf8,CS.T3 (364-383),20,121,121,100.0,0,0.0,1.0,0.0,0.0,0.0–0.0,0.0
+Nigeria_Pf8,Junctional (93-112),20,121,102,84.3,19,15.7,2.0,0.2669,0.0,0.0–0.0,1.0
+Cameroon_Ghana_NCBI,Th2R (311-327),17,92,19,20.65,73,79.35,27.0,0.9183,4.0,2.0–5.0,6.0
+Cameroon_Ghana_NCBI,Th3R (352-363),12,89,19,21.35,70,78.65,12.0,0.7852,1.0,1.0–2.0,4.0
+Cameroon_Ghana_NCBI,Th2R+Th3R combined (29 aa),29,89,15,16.85,74,83.15,37.0,0.9382,6.0,4.0–6.0,7.0
+Cameroon_Ghana_NCBI,RII+ (331-348),18,91,91,100.0,0,0.0,1.0,0.0,0.0,0.0–0.0,0.0
+Cameroon_Ghana_NCBI,Junctional motif (KLKQPADGNPDP),12,106,85,80.19,21,19.81,,,,,
